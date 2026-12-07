@@ -2,19 +2,17 @@ plugins {
     kotlin("jvm") version "2.4.20"
 }
 
-group = "dev.thebjoredcraft.kcoms"
-version = "1.0.0-SNAPSHOT"
-
 repositories {
-    mavenCentral()
+    maven("https://repo.papermc.io/repository/maven-public/")
 }
 
 dependencies {
-    testImplementation(platform("org.junit:junit-bom:6.0.0"))
-    testImplementation("org.junit.jupiter:junit-jupiter")
-    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-}
+    api(projects.kcomsApi.kcomsApiCommon)
+    api("io.papermc.paper:paper-api:26.3.build.+")
+    api("org.incendo:cloud-paper:2.0.2-SNAPSHOT")
+    api("org.incendo:cloud-kotlin-coroutines:2.0.0")
+    api("org.incendo:cloud-kotlin-extensions:2.0.0")
 
-tasks.test {
-    useJUnitPlatform()
+    api("com.github.shynixn.mccoroutine:mccoroutine-folia-api:2.23.0")
+    api("com.github.shynixn.mccoroutine:mccoroutine-folia-core:2.23.0")
 }

@@ -1,20 +1,13 @@
 plugins {
-    id("java")
+    kotlin("jvm") version "2.4.20"
 }
 
-group = "dev.thebjoredcraft.kcoms"
-version = "1.0.0-SNAPSHOT"
-
 repositories {
-    mavenCentral()
+    maven("https://repo.papermc.io/repository/maven-public/")
 }
 
 dependencies {
-    testImplementation(platform("org.junit:junit-bom:6.0.0"))
-    testImplementation("org.junit.jupiter:junit-jupiter")
-    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-}
-
-tasks.test {
-    useJUnitPlatform()
+    api(projects.kcomsApi.kcomsApiCommon)
+    api("com.velocitypowered:velocity-api:4.3.2-SNAPSHOT")
+    annotationProcessor("com.velocitypowered:velocity-api:4.3.2-SNAPSHOT")
 }
