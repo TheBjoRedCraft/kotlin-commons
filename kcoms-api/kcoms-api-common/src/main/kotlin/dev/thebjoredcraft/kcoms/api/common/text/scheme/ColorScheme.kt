@@ -1,6 +1,5 @@
 package dev.thebjoredcraft.kcoms.api.common.text.scheme
 
-import net.kyori.adventure.text.format.NamedTextColor
 import net.kyori.adventure.text.format.TextColor
 import kotlin.reflect.KClass
 
@@ -34,11 +33,13 @@ class ColorScheme private constructor(
     companion object {
         val DEFAULT = ColorScheme(
             mapOf(
-                Colors.Primary::class to TextColor.fromHexString("#3b92d1")!!,
-                Colors.Secondary::class to NamedTextColor.GRAY,
-                Colors.Success::class to NamedTextColor.GREEN,
-                Colors.Error::class to NamedTextColor.RED,
-                Colors.Warning::class to NamedTextColor.YELLOW,
+                Colors.Primary::class to TextColor.fromHexString("#5EA3C0")!!,
+                Colors.Secondary::class to TextColor.fromHexString("#B9D9DC")!!,
+                Colors.Highlight::class to TextColor.fromHexString("#FCC500")!!,
+                Colors.Info::class to TextColor.fromHexString("#DBEBE2")!!,
+                Colors.Success::class to TextColor.fromHexString("#90EE90")!!,
+                Colors.Error::class to TextColor.fromHexString("#EF4444")!!,
+                Colors.Warning::class to TextColor.fromHexString("#f0795b")!!,
             )
         )
 

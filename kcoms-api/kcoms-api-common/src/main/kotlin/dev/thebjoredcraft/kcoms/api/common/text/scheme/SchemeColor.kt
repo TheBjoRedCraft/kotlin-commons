@@ -11,6 +11,8 @@ interface SchemeColor {
 object Colors {
     object Primary : SchemeColor
     object Secondary : SchemeColor
+    object Highlight : SchemeColor
+    object Info : SchemeColor
     object Success : SchemeColor
     object Error : SchemeColor
     object Warning : SchemeColor
