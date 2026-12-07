@@ -1,6 +1,6 @@
 package dev.thebjoredcraft.kcoms.api.common.corountine
 
-import jdk.internal.reflect.Reflection.getCallerClass
+import dev.thebjoredcraft.kcoms.api.common.getCallerClass
 import kotlinx.coroutines.*
 import net.kyori.adventure.text.logger.slf4j.ComponentLogger
 import kotlin.time.Duration
@@ -19,7 +19,7 @@ private fun createTaskLogging(
     val normalizedTaskName = taskName?.takeIf { it.isNotBlank() }
     val resolvedName = normalizedTaskName ?: defaultName
     val logger =
-        getCallerClass()?.let(ComponentLogger::logger) ?: ComponentLogger.logger(defaultName)
+        getCallerClass().let(ComponentLogger::logger) ?: ComponentLogger.logger(defaultName)
 
     return TaskLogging(
         name = resolvedName,
