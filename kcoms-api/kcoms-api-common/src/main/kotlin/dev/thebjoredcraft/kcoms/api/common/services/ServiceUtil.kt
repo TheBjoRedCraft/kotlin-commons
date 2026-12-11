@@ -4,13 +4,12 @@ import net.kyori.adventure.internal.properties.AdventureProperties
 import net.kyori.adventure.util.Services
 import java.util.*
 
-internal object ServiceUtil {
+object ServiceUtil {
     @Suppress("UnstableApiUsage")
     private val SERVICE_LOAD_FAILURES_ARE_FATAL =
         AdventureProperties.SERVICE_LOAD_FAILURES_ARE_FATAL.value() == true
 
-    @PublishedApi
-    internal fun <T : Any> serviceWithFallback(type: Class<T>): T? {
+    fun <T : Any> serviceWithFallback(type: Class<T>): T? {
         val loader = ServiceLoader.load(type, type.classLoader)
         val iterator = loader.iterator()
         var firstFallback: T? = null
