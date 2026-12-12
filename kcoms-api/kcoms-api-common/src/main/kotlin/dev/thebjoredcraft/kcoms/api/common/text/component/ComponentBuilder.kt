@@ -34,20 +34,23 @@ class ComponentBuilder internal constructor(
         noinline block: ComponentBuilder.() -> Unit = {}
     ) = text(content, scheme[K::class], block)
 
-    fun primary(content: String, block: ComponentBuilder.() -> Unit = {}) =
-        colored<Colors.Primary>(content, block)
+    fun primary(content: Any, block: ComponentBuilder.() -> Unit = {}) =
+        colored<Colors.Primary>(content.toString(), block)
 
-    fun secondary(content: String, block: ComponentBuilder.() -> Unit = {}) =
-        colored<Colors.Secondary>(content, block)
+    fun info(content: Any, block: ComponentBuilder.() -> Unit = {}) =
+        colored<Colors.Info>(content.toString(), block)
 
-    fun success(content: String, block: ComponentBuilder.() -> Unit = {}) =
-        colored<Colors.Success>(content, block)
+    fun secondary(content: Any, block: ComponentBuilder.() -> Unit = {}) =
+        colored<Colors.Secondary>(content.toString(), block)
 
-    fun error(content: String, block: ComponentBuilder.() -> Unit = {}) =
-        colored<Colors.Error>(content, block)
+    fun success(content: Any, block: ComponentBuilder.() -> Unit = {}) =
+        colored<Colors.Success>(content.toString(), block)
 
-    fun warning(content: String, block: ComponentBuilder.() -> Unit = {}) =
-        colored<Colors.Warning>(content, block)
+    fun error(content: Any, block: ComponentBuilder.() -> Unit = {}) =
+        colored<Colors.Error>(content.toString(), block)
+
+    fun warning(content: Any, block: ComponentBuilder.() -> Unit = {}) =
+        colored<Colors.Warning>(content.toString(), block)
 
     fun append(component: Component) {
         delegate.append(component)
