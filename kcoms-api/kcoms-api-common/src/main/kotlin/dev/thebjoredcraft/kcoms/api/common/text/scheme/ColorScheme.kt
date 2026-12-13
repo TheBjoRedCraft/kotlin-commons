@@ -33,11 +33,11 @@ class ColorScheme private constructor(
     companion object {
         val DEFAULT = ColorScheme(
             mapOf(
-                Colors.Primary::class to TextColor.fromHexString("#5EA3C0")!!,
-                Colors.Secondary::class to TextColor.fromHexString("#B9D9DC")!!,
-                Colors.Highlight::class to TextColor.fromHexString("#FCC500")!!,
+                Colors.Primary::class to TextColor.fromHexString("#00A4FC")!!,
+                Colors.Secondary::class to TextColor.fromHexString("#0B7BAD")!!,
+                Colors.Highlight::class to TextColor.fromHexString("#18C0C4")!!,
                 Colors.Info::class to TextColor.fromHexString("#DBEBE2")!!,
-                Colors.Success::class to TextColor.fromHexString("#90EE90")!!,
+                Colors.Success::class to TextColor.fromHexString("#00FC00")!!,
                 Colors.Error::class to TextColor.fromHexString("#EF4444")!!,
                 Colors.Warning::class to TextColor.fromHexString("#f0795b")!!,
             )
