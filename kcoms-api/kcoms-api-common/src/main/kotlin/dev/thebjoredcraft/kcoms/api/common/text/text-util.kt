@@ -5,6 +5,7 @@ import dev.thebjoredcraft.kcoms.api.common.text.component.ComponentDefaults
 import dev.thebjoredcraft.kcoms.api.common.text.scheme.ColorScheme
 import net.kyori.adventure.audience.Audience
 import net.kyori.adventure.text.Component
+import net.kyori.adventure.text.minimessage.MiniMessage
 
 fun buildText(
     scheme: ColorScheme = ComponentDefaults.scheme,
@@ -16,6 +17,7 @@ fun Audience.sendText(
     block: ComponentBuilder.() -> Unit
 ) = sendMessage(buildText(scheme, block))
 
+val miniMessage = MiniMessage.miniMessage()
 
 private val smallCapsMap = mapOf(
     'a' to 'ᴀ', 'b' to 'ʙ', 'c' to 'ᴄ', 'd' to 'ᴅ', 'e' to 'ᴇ', 'f' to 'ғ',
