@@ -8,6 +8,7 @@ repositories {
 
 dependencies {
     api(projects.kcomsApi.kcomsApiCommon)
+    api(projects.kcomsApi.kcomsApiLuckperms)
     api("io.papermc.paper:paper-api:26.3.build.+")
     api("org.incendo:cloud-paper:2.0.2-SNAPSHOT")
     api("org.incendo:cloud-kotlin-coroutines:2.0.0")
